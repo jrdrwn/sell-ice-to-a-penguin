@@ -8,6 +8,10 @@
 
 A one-line pitch that sells ice to a penguin — no snow, cold, or fish clichés. Three relatable penguin problems (a cracking floe, sore waddling feet, show-off neighbours), one cube that solves them all, and a sharp turn at the end: the ice isn't just useful, it's revenge.
 
+## Why this line
+
+The pitch stacks three small penguin grievances — a cracking floe, sore feet, show-off neighbours — then answers all three with a single cube: a spare home, a spa, and, with the sting in the tail, revenge.
+
 ## Run it
 
 ```sh
